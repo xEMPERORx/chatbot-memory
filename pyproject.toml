@@ -1,0 +1,20 @@
+[project]
+name = "memory-chatbot"
+version = "0.1.0"
+description = "Memory-Augmented Chatbot with FastAPI, Streamlit, and LangChain"
+readme = "README.md"
+requires-python = "==3.11.*"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "streamlit",
+    "langchain",
+    "langchain-groq",
+    "pydantic",
+    "pydantic-settings",
+    "redis",
+    "chromadb",
+    "sentence-transformers",
+    "python-dotenv",
+    "httpx",
+]
